@@ -20,6 +20,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> I'd massively recommend trying the https://recho.atzkey.workers.dev/ project, it's a custom firmware for your Snowsky Echo (Mini & Disc) which dramatically increases the compatibility of audio files. This is custom firmware, if you're using official Snowsky firmware I'd still use the toolbox for best compatibility.
+
 The Snowsky Echo Mini is a fantastic little player, but its affordable hardware brings real limits: only certain codecs play, album art has to be encoded a very specific way, and unusual tags can confuse the on-device browser. Tracks that work everywhere else can silently refuse to appear.
 
 This toolbox points at a folder or USB drive, scans everything in it, and tells you exactly what the device will reject, then fixes it for you. Convert incompatible audio, repair or download album art, tidy metadata, and get lyrics in place, all without touching a command line.
